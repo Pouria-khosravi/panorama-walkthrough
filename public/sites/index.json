@@ -1,0 +1,9 @@
+[
+ {
+  "id": "office",
+  "name": "Demo office (synthetic)",
+  "description": "A two-storey office rendered by tools/synthscene.py. No real building is shown.",
+  "stations": 17,
+  "levels": 2
+ }
+]
